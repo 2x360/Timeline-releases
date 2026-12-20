@@ -1,0 +1,29 @@
+name: Publish verified Timeline binaries
+on:
+  push:
+    branches: [binary-staging]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          sha256sum --check SHA256SUMS
+          version=$(cat VERSION)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+-rc[0-9]+$ ]]
+          jars=()
+          for target in 1.21.11 26.1.2 26.2 26.3; do
+            file="timeline-$version+$target.jar"
+            [[ "$(unzip -p "$file" fabric.mod.json | jq -r '.id+"@"+.version')" == "timeline@$version" ]]
+            jars+=("$file")
+          done
+          gh release create "v$version" --target main --title "Timeline v$version" --prerelease \
+            --notes-file CHANGELOG.md "${jars[@]}"
