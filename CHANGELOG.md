@@ -1,23 +1,16 @@
-# Timeline 1.0.0-rc2
+# Timeline 1.0.0-rc4
 
-Replay now keeps the live server connection active during playback. The F7 Hub can also show changelogs and install new Timeline releases when you exit Minecraft.
+## What's new
 
-## Multiplayer playback
+- Browse clips by favorite, highlight or recording source. Open the three-dot menu for clip actions, or select several clips for a batch export.
+- Watch replays with a single row of controls. Pause or hover for key hints, click the keyboard icon for shortcuts, or press F1 to hide the interface.
+- Jump straight to blending, audio or presets in the export dialog. Wide screens show a source thumbnail with a portrait crop guide.
+- Choose a clip length in the new welcome tour. The redesigned menus use clearer text, subtle animations and a pale blue default accent. Existing accent choices are preserved.
 
-- Timeline keeps sending normal idle tick and position updates while replay is playing or paused.
-- Teleports, knockback, respawns and server configuration changes return you to live play so Minecraft can handle them promptly. These events may interrupt exports.
-- Your player remains in the world. Normal server AFK rules and damage still apply.
+## Updating
 
-## Updates
+On RC2 or RC3, open **F7 → Settings → About → Check now**, choose **Install on exit**, then restart Minecraft.
 
-- Install RC2 manually once. Older versions do not include the updater.
-- Timeline checks for compatible public releases at startup and every five minutes. Open F7 for the changelog and choose **Install on exit**.
-- **Settings → About** includes automatic installation, manual checks and an option to turn checks off. Automatic installation includes release candidates and is off by default.
-- The updater verifies the publisher, checksum and mod metadata, then swaps the JAR after exit and keeps a backup. Restart Minecraft to load the new version.
-
-## Installation
-
-Use Fabric Loader and Fabric API. Download one JAR matching your Minecraft version. The 26.1.2 build also supports 26.1 and 26.1.1. Remove older Timeline JARs before installing manually.
+For a manual install, replace the previous Timeline JAR with the file for your Minecraft version. The 26.1.2 build also supports 26.1 and 26.1.1. Fabric Loader and Fabric API are required.
 
 © 2026 2x360 (Kiyne), lwkSlick and respective rights holders. All rights reserved.
-
