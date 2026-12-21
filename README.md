@@ -2,7 +2,7 @@
 
 **Save the last minute of Minecraft, replay it from another angle and edit the highlight in game.**
 
-Public downloads are paused. Future builds will appear in [Releases](https://github.com/2x360/Timeline-releases/releases)
+[Download Timeline 1.0.0-rc5](https://github.com/2x360/Timeline-releases/releases/tag/v1.0.0-rc5) · [All releases](https://github.com/2x360/Timeline-releases/releases)
 
 ## Inside Timeline
 
