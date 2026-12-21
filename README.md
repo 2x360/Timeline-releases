@@ -4,6 +4,22 @@
 
 [Download Timeline and read the changelog](https://github.com/2x360/Timeline-releases/releases)
 
+## Inside Timeline
+
+RC4 brings a redesigned Library, a compact replay player and faster access to export settings. Pause or hover over the top bar for key hints. Press **F1** to hide the controls.
+
+| Welcome | Library |
+| --- | --- |
+| ![Timeline Welcome](assets/screenshots/welcome.png) | ![Timeline Library](assets/screenshots/library.png) |
+
+| Player | Shortcuts |
+| --- | --- |
+| ![Timeline Player](assets/screenshots/player.png) | ![Timeline Shortcuts](assets/screenshots/shortcuts.png) |
+
+| Editor | Settings |
+| --- | --- |
+| ![Timeline Editor](assets/screenshots/editor.png) | ![Timeline Settings](assets/screenshots/settings.png) |
+
 ## Install
 
 1. Install [Fabric Loader](https://fabricmc.net/use/installer/) and [Fabric API](https://modrinth.com/mod/fabric-api) for your Minecraft version.
