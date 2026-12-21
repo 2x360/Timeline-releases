@@ -2,11 +2,11 @@
 
 **Save the last minute of Minecraft, replay it from another angle and edit the highlight in game.**
 
-[Download Timeline and read the changelog](https://github.com/2x360/Timeline-releases/releases)
+Public downloads are paused. Future builds will appear in [Releases](https://github.com/2x360/Timeline-releases/releases)
 
 ## Inside Timeline
 
-RC4 brings a redesigned Library, a compact replay player and faster access to export settings. Pause or hover over the top bar for key hints. Press **F1** to hide the controls.
+Pause or hover over the top bar for key hints. Press **F1** to hide the controls.
 
 | Welcome | Library |
 | --- | --- |
@@ -37,7 +37,7 @@ Press **F7** to browse the Library and settings. Use **F8** to mark a moment, **
 
 ## In-game updates
 
-Install **1.0.0-rc2** or later once to get update notifications and changelogs in the F7 Hub. Choose **Install on exit** to update after you close Minecraft. In **Settings → About**, you can enable automatic installation, check manually or turn off checks. Automatic installation includes release candidates.
+Timeline checks for update notifications and changelogs in the F7 Hub. Choose **Install on exit** to update after you close Minecraft. In **Settings → About**, you can enable automatic installation, check manually or turn off checks. Automatic installation includes release candidates.
 
 Updates require a standalone Timeline JAR. If you use a launcher-managed modpack, follow the pack’s instructions. An in-place update preserves the original filename. Check the version in **About**. The previous build is kept next to the JAR with a `.bak` extension.
 
