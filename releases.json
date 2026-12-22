@@ -1,0 +1,34 @@
+[
+  {
+    "tag_name": "v1.0.0-rc5",
+    "published_at": "2026-12-21T14:13:48Z",
+    "prerelease": true,
+    "body": "# Timeline 1.0.0-rc5\n\n## Replay and export\n\n- Press **3** or choose **Spectate** from the camera menu to pick a player by name. See their held items, crosshair and available health and equipment data. The server does not send other players’ full inventories, hunger or XP.\n- Improved local knockback interpolation in freecam and corrected hurt camera timing for older recordings.\n- Watch the live export preview while adjusting framing, frame blending and motion blur.\n- Adjust playback volume for Minecraft, desktop audio, microphone and voice chat. Click a percentage to enter an exact value.\n\n## Interface and recording\n\n- Edit shortcuts during the welcome tour and swap conflicting keys. The library, settings and playback controls now share a neutral dark palette, rounded controls and smoother transitions.\n- Choose audio devices in settings. Automatic highlights default to off. Kill and totem highlights require recent damage from you to the other player. Re-enable totem detection to use the new behavior.\n- Camera keyframes retain first-person mode and the selected spectator target.\n\n## Installation\n\nChoose the JAR for your Minecraft version. The 26.1.2 build also supports 26.1 and 26.1.1. Fabric Loader and Fabric API are required. Replace your existing Timeline JAR or check for updates under **Settings → About**.\n\n© 2026 2x360 (Kiyne), lwkSlick and respective rights holders. All rights reserved.\n",
+    "assets": [
+      {
+        "name": "timeline-1.0.0-rc5+1.21.11.jar",
+        "size": 2199040,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc5/timeline-1.0.0-rc5%2B1.21.11.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc5+26.1.2.jar",
+        "size": 2196415,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc5/timeline-1.0.0-rc5%2B26.1.2.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc5+26.2.jar",
+        "size": 2196613,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc5/timeline-1.0.0-rc5%2B26.2.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc5+26.3.jar",
+        "size": 2197600,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc5/timeline-1.0.0-rc5%2B26.3.jar"
+      }
+    ]
+  }
+]
