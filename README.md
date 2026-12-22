@@ -14,16 +14,27 @@ One recording can give you a first-person highlight, a slow-motion breakdown and
 
 ## Why use Timeline?
 
-Traditional clipping apps like Medal save a video of what you saw. Timeline saves the Minecraft world updates your client received, along with your movement, aim and selected audio. When you open a clip, Minecraft draws the scene again. That gives you control over the shot long after the match ends.
+**Play with the settings that give you the best FPS. Render with the settings that give you the best shot.** You can play a match with shaders off and the full HUD visible, then export the winning hit in 4K with shaders, a clean frame and a moving camera.
 
-| What you want to do | A conventional video clip | A Timeline recording |
+A traditional clipping app like Medal saves video frames. Timeline saves the world updates Minecraft received, your movement, aim and selected audio. Minecraft draws the scene again when you replay it.
+
+| | Traditional video clipping | Timeline |
 | --- | --- | --- |
-| See why a hit connected | Slow down the captured view | Step through the exchange one tick at a time and inspect it from the side |
-| Show both players in a duel | Use another recording or a camera angle captured during play | Switch between your view, a recorded player and a free camera |
-| Remove a busy HUD | Crop or cover the affected pixels | Hide individual overlays, change names and render the scene again |
-| Turn a landscape fight into a short | Reframe the recorded image | Move the camera, follow the subject and compose directly in 9:16 |
-| Make a cinematic version | Work with the frames and graphics already captured | Change shaders, field of view, camera paths, render resolution and motion blur |
-| Share immediately | Send or upload an existing video | Render a video first, or queue multiple versions of the same moment |
+| **Gameplay performance** | Captures and encodes video while you play, often using a hardware encoder | Defers video rendering and encoding until export. During play, the mod buffers game data and selected audio |
+| **Storage** | Video size grows with bitrate and duration | Keep compact replay files and render only the highlights you want to share |
+| **Post-capture control** | Slow down, crop or edit the recorded view | Step through a hit tick by tick, switch to your opponent’s perspective or fly around the fight |
+| **Frame rate and resolution** | The original video limits the detail and distinct frames available to edit | Render at a different resolution and frame rate from gameplay, with settings up to 7680 × 4320 and 480 FPS¹ |
+| **Visuals** | The video preserves the graphics settings used during play | Switch shaders and resource packs before rendering. Adjust motion blur and frame blending for the final video |
+| **Framing** | Visible HUD elements and the original field of view are part of the image | Hide overlays, change FOV, move the camera and compose a 9:16 shot around the action |
+| **Footprint** | Uses a separate capture app or driver overlay | Capture, replay and edit inside Minecraft. No separate recorder needs to run in the background. Video export uses FFmpeg |
+
+¹ These are separate configuration limits. Practical combinations depend on hardware, memory and encoder support. Recording still uses CPU and memory, and the effect on gameplay FPS varies by system and scene.
+
+### How much space can a replay save?
+
+One **13.4-second** Minecraft 1.21.11 test recording in a simple singleplayer world used **206 KB** before export. For the same duration, video at **10 Mbps** would use about **16.8 MB** (81× the replay size), and **40 Mbps** would use about **67 MB** (325×).
+
+Those video sizes are bitrate estimates, excluding audio and container overhead. This example illustrates how a replay can be hundreds of times smaller than high-bitrate video. Busy servers, new chunks and recorded audio can make replay files much larger. The finished video still takes up space.
 
 **When to use Medal instead.** If you want a ready-to-share video, a webcam overlay, desktop footage or one recorder for multiple games, a video recorder is a good fit. Medal also supports [saving recent gameplay](https://support.medal.tv/support/solutions/articles/48001157618) and [separate audio tracks](https://support.medal.tv/support/solutions/articles/48000922091-my-clips-don-t-have-sound-). Timeline’s biggest advantage is the freedom to direct the scene afterward.
 
