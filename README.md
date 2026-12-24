@@ -6,7 +6,7 @@ Timeline is a client-side replay recorder and video editor for Minecraft Java Ed
 
 One recording can give you a first-person highlight, a slow-motion breakdown and a vertical short. You can make all three inside Minecraft, even if you never moved the camera during the match.
 
-**[Download Timeline 1.0.0-rc5](https://github.com/2x360/Timeline-releases/releases/tag/v1.0.0-rc5)** · [All releases](https://github.com/2x360/Timeline-releases/releases)
+**[Download Timeline 1.0.0-rc7](https://github.com/2x360/Timeline-releases/releases/tag/v1.0.0-rc7)** · [All releases](https://github.com/2x360/Timeline-releases/releases)
 
 [First clip](#your-first-clip) · [Screenshots](#inside-timeline) · [Install](#install) · [Capture](#capture) · [Audio](#audio-and-voice-chat) · [Replay](#replay) · [Edit](#edit) · [Export](#export) · [Files](#files-and-projects) · [FAQ](#common-questions)
 
@@ -62,14 +62,14 @@ Captured in Minecraft 1.21.11 with Timeline RC5. Select any screenshot to see th
 
 ## Install
 
-Choose one Fabric build for Minecraft Java Edition. These links download RC5 directly from [GitHub Releases](https://github.com/2x360/Timeline-releases/releases/tag/v1.0.0-rc5).
+Choose one Fabric build for Minecraft Java Edition. These links download RC7 directly from [GitHub Releases](https://github.com/2x360/Timeline-releases/releases/tag/v1.0.0-rc7).
 
 | Minecraft | Timeline build | Java |
 | --- | --- | --- |
-| 1.21.11 | [Download for 1.21.11](https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc5/timeline-1.0.0-rc5%2B1.21.11.jar) | 21 |
-| 26.1, 26.1.1, 26.1.2 | [Download for 26.1.2](https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc5/timeline-1.0.0-rc5%2B26.1.2.jar) | 25 |
-| 26.2 | [Download for 26.2](https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc5/timeline-1.0.0-rc5%2B26.2.jar) | 25 |
-| 26.3 | [Download for 26.3](https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc5/timeline-1.0.0-rc5%2B26.3.jar) | 25 |
+| 1.21.11 | [Download for 1.21.11](https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc7/timeline-1.0.0-rc7%2B1.21.11.jar) | 21 |
+| 26.1, 26.1.1, 26.1.2 | [Download for 26.1.2](https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc7/timeline-1.0.0-rc7%2B26.1.2.jar) | 25 |
+| 26.2 | [Download for 26.2](https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc7/timeline-1.0.0-rc7%2B26.2.jar) | 25 |
+| 26.3 | [Download for 26.3](https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc7/timeline-1.0.0-rc7%2B26.3.jar) | 25 |
 
 1. Install [Fabric Loader](https://fabricmc.net/use/installer/) for your Minecraft version.
 2. Place [Fabric API](https://modrinth.com/mod/fabric-api) and the matching Timeline JAR in your instance’s `mods` folder. Remove any older Timeline JAR first.
