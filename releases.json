@@ -1,5 +1,37 @@
 [
   {
+    "tag_name": "v1.0.0-rc7",
+    "published_at": "2026-12-24T15:02:33Z",
+    "prerelease": true,
+    "body": "# Timeline 1.0.0-rc7\n\n## Export audio\n\n- Muting Minecraft’s master volume now keeps your speakers quiet while Timeline renders game audio. Individual sound categories and project volume keys still apply. To make a silent video, turn off **Audio** in the export dialog.\n- If Timeline detects silence in the captured mix with no added music, it saves the video, shows a warning and skips automatic sharing. Check the file in **Exports** before sharing it.\n\n## Also new since the public RC5 build\n\n### Share a clip\n\n1. Press **X → Share** in the replay viewer or editor, or choose **Share** beside a saved video in **Exports**.\n2. Drag the handles to trim the clip. Press **Space** to loop the selection. Your original stays intact.\n3. Choose **Temporary** for a Litterbox link lasting 1, 12, 24 or 72 hours (up to 1 GB), or **Long-term** for Catbox (up to 200 MB).\n4. Select **Upload & copy link**. Paste the link into chat to open the Timeline player, or choose **Copy MP4** for a direct download.\n\nUse the clock in **Exports** to find previous links. If an upload fails, you can retry without rendering again.\n\n**Before uploading**, check the HUD, chat and audio. Anyone with the link can watch or download the video. Player links include your Minecraft username and UUID. Discord previews can also upload a public thumbnail. Clearing your local history does not remove files from the host.\n\n### Audio recovery and mixing\n\n- Fixed cases where Minecraft sounds played in the viewer but went missing from the exported video. Timeline waits for sounds to start and retries audio setup if the device rejects optional settings.\n- If FFmpeg rejects custom audio settings, Timeline retries with compatible defaults. If that also fails, it keeps the video and audio files for recovery.\n- Desktop recordings that already include Minecraft and voice chat no longer double up those sounds by default. If your desktop input excludes both, enable **Layer separate desktop audio on export** in **Settings → Voice & audio**.\n\n## Installation\n\nReplace your existing Timeline JAR with the build for your Minecraft version, or check **Settings → About** for updates. The 26.1.2 build also supports 26.1 and 26.1.1. Fabric Loader and Fabric API are required. Clip sharing requires FFmpeg.\n\n© 2026 2x360 (Kiyne), lwkSlick and respective rights holders. All rights reserved.\n",
+    "assets": [
+      {
+        "name": "timeline-1.0.0-rc7+1.21.11.jar",
+        "size": 2253106,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc7/timeline-1.0.0-rc7%2B1.21.11.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc7+26.1.2.jar",
+        "size": 2250188,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc7/timeline-1.0.0-rc7%2B26.1.2.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc7+26.2.jar",
+        "size": 2250388,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc7/timeline-1.0.0-rc7%2B26.2.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc7+26.3.jar",
+        "size": 2251391,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc7/timeline-1.0.0-rc7%2B26.3.jar"
+      }
+    ]
+  },
+  {
     "tag_name": "v1.0.0-rc5",
     "published_at": "2026-12-21T14:13:48Z",
     "prerelease": true,
