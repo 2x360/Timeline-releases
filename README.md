@@ -87,12 +87,12 @@ The welcome tour lets you change shortcuts directly. If a key is already taken, 
 
 Automatic installation includes release candidates. If your launcher manages the modpack, follow its update instructions.
 
-Timeline checks [public GitHub releases](https://github.com/2x360/Timeline-releases/releases) at startup and every five minutes. The F7 Hub shows the changelog for the newest build that matches your Minecraft version. Choose **Install on exit** and restart Minecraft. Under **Settings → About**, you can enable automatic installation, disable checks or check now.
+Timeline checks [public GitHub releases](https://github.com/2x360/Timeline-releases/releases) at startup and every five minutes. The F7 Hub shows the changelog for the newest build that matches your Minecraft version. Choose **Install on exit**, wait for verification, then quit Minecraft normally and restart. Under **Settings → About**, you can enable automatic installation, disable checks or check now.
 
 <details>
 <summary>Update checks, filenames and rollback</summary>
 
-The updater requires a standalone Timeline JAR in the instance’s `mods` folder. It checks the publisher, release checksum, mod ID and version. It replaces the existing JAR on exit, so its filename can still show an older version. Check **About** for the loaded version. To roll back, close the game and replace the active JAR with its adjacent `.jar.bak` backup.
+The updater requires a standalone Timeline JAR in the instance’s `mods` folder. It checks the publisher, release checksum, mod ID and version. Check **About** for the loaded version. Updaters through RC8 kept the old filename even after a successful update. Newer updaters use the release filename and keep the previous file as `.jar.bak`. To roll back, close Minecraft, move the active Timeline JAR out of `mods`, then remove the final `.bak` from the backup you want to restore.
 
 </details>
 
@@ -297,8 +297,8 @@ Check that Timeline can find the FFmpeg executable, then try H.264 with a short 
 
 ## Credits
 
-Timeline is made by **2x360 (Kiyne)** and **lwkSlick**. Its interface uses [Inter](https://rsms.me/inter/) and [Lucide](https://lucide.dev/).
+Timeline is owned by **2x360 (Kiyne)**. Contributors include **lwkslick** and **rvyyvn**. Its interface uses [Inter](https://rsms.me/inter/) and [Lucide](https://lucide.dev/).
 
 ## License
 
-Copyright © 2026 2x360 (Kiyne), lwkSlick and respective rights holders. All rights reserved. See the license included in each JAR.
+Copyright © 2026 2x360 (Kiyne) and respective rights holders. All rights reserved. See the license included in each JAR.
