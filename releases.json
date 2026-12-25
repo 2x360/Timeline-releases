@@ -1,5 +1,37 @@
 [
   {
+    "tag_name": "v1.0.0-rc8",
+    "published_at": "2026-12-25T04:04:20Z",
+    "prerelease": true,
+    "body": "# Timeline 1.0.0-rc8\n\n## Replay and editing\n\n- Press **T** to show or hide the visual timeline. Timeline remembers your choice. Thumbnails fill in as you watch or scrub.\n- Drag either end of the strip to trim. Use **Ctrl+Z** to undo and **Ctrl+Y** or **Ctrl+Shift+Z** to redo a trim.\n\n## Export\n\n- Keep rendering when Minecraft loses focus or is minimized. Timeline requests a desktop notification when a minimized export finishes.\n- Press **Space** to pause or resume rendering. **Enter** keeps the frames rendered so far and **Esc** cancels.\n- Queued jobs are saved per recording or project. Reopen it and press **X**, then **R** to run the queue. Interrupted jobs restart from the beginning. **Delete** clears the queue.\n\n## Library\n\n- Filter by server, date, duration and favorites. Search for a duration such as `42s` or `1:00`.\n- Card size, filters, sorting and export orientation now persist across sessions.\n- Restore deleted clips and exports from the trash for up to seven days.\n\n## Sharing\n\n1. Choose **Share** and enter an optional public title.\n2. Move the playhead and click the bookmark to set the link's start time. Anyone with the link can still watch the entire uploaded selection.\n3. Open the clock in **Exports** to find thumbnails, expiration dates and links on this device.\n\n## Updates\n\n- Read the full release notes in a scrollable window. **Install on exit** now shows download and verification progress.\n- Timeline remembers which version you chose to install. If installation fails, retry from **Settings → About → Check now**.\n\n## Installation\n\nReplace your old Timeline JAR with the file for your Minecraft version. The 26.1.2 build also supports 26.1 and 26.1.1. Fabric Loader and Fabric API are required. Video export and clip sharing require FFmpeg.\n",
+    "assets": [
+      {
+        "name": "timeline-1.0.0-rc8+1.21.11.jar",
+        "size": 2485747,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc8/timeline-1.0.0-rc8%2B1.21.11.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc8+26.1.2.jar",
+        "size": 2482559,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc8/timeline-1.0.0-rc8%2B26.1.2.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc8+26.2.jar",
+        "size": 2482761,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc8/timeline-1.0.0-rc8%2B26.2.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc8+26.3.jar",
+        "size": 2483743,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc8/timeline-1.0.0-rc8%2B26.3.jar"
+      }
+    ]
+  },
+  {
     "tag_name": "v1.0.0-rc7",
     "published_at": "2026-12-24T15:02:33Z",
     "prerelease": true,
