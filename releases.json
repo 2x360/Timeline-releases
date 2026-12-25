@@ -1,5 +1,37 @@
 [
   {
+    "tag_name": "v1.0.0-rc9",
+    "published_at": "2026-12-25T12:07:36Z",
+    "prerelease": true,
+    "body": "# Timeline 1.0.0-rc9\n\n## Replay and timeline\n\n- The visual filmstrip now sits directly in the top bar in place of the thin track. Press **T** to switch between the filmstrip and the plain line.\n- On first open, Timeline fills the timeline thumbnails in one quick pass behind a **Preparing timeline** cover (press **Esc** to skip) and caches them on disk so reopening the clip is instant. Frames survive jumping around. Clips longer than five minutes fill in as you watch.\n- Replaced the pixelated redo icon fallback with a smooth icon matching undo.\n- Fixed a black sky when jumping far while paused across all renderers. Under VulkanMod, reloaded chunks are marked ready to draw immediately.\n- Restored Sodium terrain when returning to a live server after replay playback.\n\n## Sound\n\n- Timeline now tapes every one-shot world sound you actually hear (hits, footsteps, blocks, explosions, and more) with its exact sound file, volume, and pitch so playback and exports match live gameplay. Applies to new clips recorded with this version; older clips keep playing as before.\n\n## Export and sharing\n\n- Reduced export copies and GPU blur passes on Sodium and VulkanMod, keeping native Vulkan video layout through FFmpeg. Minecraft 1.21.11 with VulkanMod 0.6.8 also supports opt-in asynchronous readback via `-Dtimeline.vulkanAsync=true` for video exports without motion blur.\n- Added a **Share** button to the **Saved** notice after exporting a video, opening the share screen for that file. Hovering the notice now shows a soft shadow instead of a colored outline.\n\n## Updates and credits\n\n- **Install on exit** now waits for an active download to finish before applying the update on shutdown (if incomplete after 45 seconds, retry from **Settings → About**).\n- Automatically repairs legacy versioned JAR filenames left by older updaters when a rollback `.bak` copy is present.\n- Updated contributor credits (`2x360` author; `lwkslick` and `rvyyvn` contributors).\n\n## Installation\n\nReplace your old Timeline JAR with the file for your Minecraft version. The 26.1.2 build also supports 26.1 and 26.1.1. Fabric Loader and Fabric API are required. Video export and clip sharing require FFmpeg.\n",
+    "assets": [
+      {
+        "name": "timeline-1.0.0-rc9+1.21.11.jar",
+        "size": 2130275,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc9/timeline-1.0.0-rc9%2B1.21.11.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc9+26.1.2.jar",
+        "size": 2122037,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc9/timeline-1.0.0-rc9%2B26.1.2.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc9+26.2.jar",
+        "size": 2122238,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc9/timeline-1.0.0-rc9%2B26.2.jar"
+      },
+      {
+        "name": "timeline-1.0.0-rc9+26.3.jar",
+        "size": 2123229,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/2x360/Timeline-releases/releases/download/v1.0.0-rc9/timeline-1.0.0-rc9%2B26.3.jar"
+      }
+    ]
+  },
+  {
     "tag_name": "v1.0.0-rc8",
     "published_at": "2026-12-25T04:04:20Z",
     "prerelease": true,
